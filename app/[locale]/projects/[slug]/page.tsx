@@ -35,6 +35,11 @@ export default async function ProjectDetailPage({
   const location = locale === "ar" ? project.locationAr : project.locationEn;
   const unitType = locale === "ar" ? project.unitTypeAr : project.unitTypeEn;
   const highlights = locale === "ar" ? project.highlightsAr : project.highlightsEn;
+  const formattedPrice = new Intl.NumberFormat(locale === "ar" ? "ar-EG" : "en-EG", {
+    style: "currency",
+    currency: "EGP",
+    maximumFractionDigits: 0
+  }).format(project.startingPrice);
   const whatsappMessage = encodeURIComponent(
     locale === "ar" ? `مرحباً، أريد حجز استشارة بخصوص مشروع ${title}` : `Hello, I want to book a consultation for ${title}`
   );
@@ -62,7 +67,7 @@ export default async function ProjectDetailPage({
 
           <div className="border border-brand-gold/25 bg-brand-navy px-5 py-5 text-white shadow-[0_16px_40px_rgba(15,26,43,0.16)] sm:px-6">
             <p className="text-sm text-white/70">{locale === "ar" ? "السعر يبدأ من" : "Starting From"}</p>
-            <p className="mt-2 text-3xl font-bold text-brand-gold sm:text-4xl">${project.startingPrice.toLocaleString()}</p>
+            <p className="mt-2 text-3xl font-bold text-brand-gold sm:text-4xl">{formattedPrice}</p>
 
             <div className="mt-6 flex flex-col gap-3">
               <CtaButton href={`/${locale}/contact#consultation-form`} className="justify-center">

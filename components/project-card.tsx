@@ -8,6 +8,11 @@ export function ProjectCard({ locale, project, priority = false }: { locale: Loc
   const title = locale === "ar" ? project.titleAr : project.titleEn;
   const location = locale === "ar" ? project.locationAr : project.locationEn;
   const unitType = locale === "ar" ? project.unitTypeAr : project.unitTypeEn;
+  const formattedPrice = new Intl.NumberFormat(locale === "ar" ? "ar-EG" : "en-EG", {
+    style: "currency",
+    currency: "EGP",
+    maximumFractionDigits: 0
+  }).format(project.startingPrice);
 
   return (
     <article className="overflow-hidden border border-brand-gray/40 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
@@ -30,7 +35,7 @@ export function ProjectCard({ locale, project, priority = false }: { locale: Loc
           <div className="flex flex-wrap gap-2 text-xs sm:text-sm text-brand-muted">
             <span className="rounded-full bg-slate-50 px-3 py-1">{unitType}</span>
             <span className="rounded-full bg-brand-gold/10 px-3 py-1 text-brand-gold">
-              ${project.startingPrice.toLocaleString()}
+              {formattedPrice}
             </span>
           </div>
         </div>

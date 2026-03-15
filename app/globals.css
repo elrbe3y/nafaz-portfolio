@@ -17,11 +17,7 @@ body {
 }
 
 .luxury-field {
-  @apply w-full rounded-xl border border-brand-gray bg-white px-4 py-3 text-sm font-medium text-brand-navy outline-none transition;
-}
-
-.luxury-field::placeholder {
-  @apply text-brand-navy/60 font-normal;
+  @apply w-full rounded-xl border border-brand-gray bg-white px-4 py-3 text-sm text-brand-navy outline-none transition;
 }
 
 .luxury-field:focus {

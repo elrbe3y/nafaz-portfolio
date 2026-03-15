@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { ContactHighlight } from "@/components/contact-highlight";
+import { ContactForm } from "@/components/contact-form";
 import { CtaButton } from "@/components/cta-button";
 import { HeroMedia } from "@/components/hero-media";
 import { ProjectCard } from "@/components/project-card";
@@ -168,7 +168,33 @@ export default async function HomePage({
         </div>
       </section>
 
-      <ContactHighlight locale={locale} />
+      <section id="contact-now" className="mx-auto w-full max-w-7xl px-4 pb-10 sm:px-6 sm:pb-12 lg:px-8 lg:pb-16">
+        <div className="border border-brand-gray/40 bg-slate-50 p-5 sm:p-6 lg:p-8">
+          <div className="mb-6">
+            <h2 className="text-2xl font-semibold text-brand-navy md:text-3xl">
+              {locale === "ar" ? "تواصل معنا" : "Contact Us"}
+            </h2>
+            <p className="mt-2 text-sm text-brand-muted sm:text-base">
+              {locale === "ar"
+                ? "املأ النموذج وسيتواصل معك فريقنا خلال وقت قصير."
+                : "Fill out the form and our team will reach you shortly."}
+            </p>
+          </div>
+
+          <ContactForm
+            locale={locale}
+            idPrefix={`home-contact-${locale}`}
+            labels={{
+              name: dict.contact.name,
+              phone: dict.contact.phone,
+              email: dict.contact.email,
+              request: dict.contact.request,
+              budget: dict.contact.budget,
+              submit: dict.contact.submit
+            }}
+          />
+        </div>
+      </section>
     </div>
   );
 }

@@ -24,7 +24,7 @@ export function ContactForm({ locale, labels, compact = false, className = "", i
     <form
       id={`${idPrefix}-form`}
       suppressHydrationWarning
-      className={`border border-brand-gray/40 bg-white shadow-sm ${compact ? "space-y-4 p-4 sm:p-5" : "space-y-5 p-5 sm:p-6"} ${className}`}
+      className={`rounded-3xl border border-brand-gray/40 bg-white shadow-sm ${compact ? "space-y-4 p-4 sm:p-5" : "space-y-5 p-5 sm:p-6"} ${className}`}
       onSubmit={(event) => {
         event.preventDefault();
         setSubmitted(true);
@@ -60,13 +60,13 @@ export function ContactForm({ locale, labels, compact = false, className = "", i
 
       <button
         type="submit"
-        className={`inline-flex items-center justify-center rounded-full bg-brand-gold px-6 py-3 text-sm font-bold text-white transition hover:bg-brand-gold-soft ${compact ? "w-full sm:w-auto" : "w-full sm:w-auto"}`}
+        className={`inline-flex items-center justify-center rounded-full bg-brand-gold px-6 py-3 text-sm font-semibold text-brand-navy transition hover:bg-brand-gold-soft ${compact ? "w-full sm:w-auto" : "w-full sm:w-auto"}`}
       >
         {labels.submit}
       </button>
 
       {submitted && (
-        <p className="rounded-2xl border border-brand-gold/60 bg-brand-gold/15 px-4 py-3 text-sm font-semibold text-brand-navy">
+        <p className="rounded-2xl border border-brand-gold/40 bg-brand-gold/10 px-4 py-3 text-sm font-medium text-brand-navy">
           {locale === "ar"
             ? "شكراً لك، سيتواصل معك أحد مستشارينا خلال ساعتين."
             : "Thank you. One of our consultants will contact you within two hours."}

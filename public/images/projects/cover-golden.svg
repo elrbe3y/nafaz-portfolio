@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Golden District cover">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f1a2b"/><stop offset="100%" stop-color="#3a4f6e"/></linearGradient></defs>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <g fill="#c6a15b" opacity="0.2"><rect x="220" y="140" width="180" height="700"/><rect x="470" y="260" width="240" height="580"/><rect x="780" y="190" width="230" height="650"/><rect x="1080" y="280" width="260" height="560"/></g>
+</svg>

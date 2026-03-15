@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Azure Bay cover">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f1a2b"/><stop offset="100%" stop-color="#30507a"/></linearGradient></defs>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <circle cx="1260" cy="230" r="120" fill="#c6a15b" opacity="0.25"/>
+  <rect x="160" y="500" width="1240" height="300" fill="#c6a15b" opacity="0.18"/>
+</svg>

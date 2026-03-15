@@ -1,0 +1,20 @@
+<!-- Robots Meta Tags -->
+User-agent: *
+Allow: /
+Allow: /ar
+Allow: /en
+Allow: /ar/projects
+Allow: /en/projects
+Allow: /ar/contact
+Allow: /en/contact
+
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+
+# Sitemap reference
+Sitemap: https://example.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 1
+Request-rate: 10/1s
